@@ -1,0 +1,48 @@
+[
+  {
+    "content_id": "c4380566-9eef-4751-aa5f-a3ec6559d9ce",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-07-01T06:40:48.807812+00:00",
+    "llm_score": 0.2,
+    "structural_score": null,
+    "confidence": 0.2,
+    "attribution": "uncertain",
+    "label": "placeholder \u2014 confidence scoring coming in Milestone 4",
+    "status": "classified"
+  },
+  {
+    "content_id": "f7477a6c-fe08-4f32-af8b-87955215438e",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-07-01T06:45:23.859345+00:00",
+    "llm_score": 0.2,
+    "structural_score": null,
+    "confidence": 0.2,
+    "attribution": "uncertain",
+    "label": "placeholder \u2014 confidence scoring coming in Milestone 4",
+    "status": "classified"
+  },
+  {
+    "content_id": "a8499fc3-166a-4895-bc6b-fc3ef3c5c6eb",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-07-01T06:48:21.436131+00:00",
+    "llm_score": 0.2,
+    "structural_score": 0.5,
+    "confidence": 0.32,
+    "attribution": "likely_human",
+    "label": "Our system found this content consistent with human authorship based on the signals available to it.",
+    "status": "classified",
+    "appeal_reasoning": null
+  },
+  {
+    "content_id": "3e2e9144-1d46-4cfb-8f60-503291fa8adb",
+    "creator_id": "test-user-2",
+    "timestamp": "2026-07-01T06:49:33.502199+00:00",
+    "llm_score": 0.5,
+    "structural_score": 0.5617,
+    "confidence": 0.5247,
+    "attribution": "uncertain",
+    "label": "Our system could not confidently determine whether this content is AI-generated or human-written. This label reflects genuine uncertainty, not a judgment against the creator.",
+    "status": "classified",
+    "appeal_reasoning": null
+  }
+]
